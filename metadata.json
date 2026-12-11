@@ -1,0 +1,7 @@
+{
+  "name": "Recipe Scaler — Smart Recipe Calculator",
+  "description": "Scale recipe ingredients accurately with instant portion calculations, strict validation, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

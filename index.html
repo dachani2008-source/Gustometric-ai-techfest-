@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GUSTOMETRIC — Adaptive Culinary Precision Lab & Nutrition</title>
+    <meta name="description" content="GUSTOMETRIC: Scale recipe ingredients with mathematical fidelity, kitchen fractions, detailed nutritional analysis, and mise-en-place checklists." />
+    <meta property="og:title" content="GUSTOMETRIC — Adaptive Culinary Precision Lab & Nutrition" />
+    <meta property="og:description" content="Architectural culinary scaling with intelligent ingredient nutrition, kitchen fractions, and precision portion dialing." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- EDITORIAL TICKER BAR -->
+    <div class="ticker-bar" aria-hidden="true">
+      <div class="ticker-track">
+        <span>&bull; GUSTOMETRIC ADAPTIVE CULINARY LAB</span>
+        <span>&bull; PRECISE RATIO SCALING</span>
+        <span>&bull; SMART KITCHEN FRACTIONS</span>
+        <span>&bull; MACRONUTRIENT &amp; MICRONUTRIENT ESTIMATION</span>
+        <span>&bull; MISE-EN-PLACE CHECKLIST</span>
+        <span>&bull; ZERO FLAVOR DILUTION</span>
+        <span>&bull; GUSTOMETRIC ADAPTIVE CULINARY LAB</span>
+        <span>&bull; PRECISE RATIO SCALING</span>
+        <span>&bull; SMART KITCHEN FRACTIONS</span>
+        <span>&bull; MACRONUTRIENT &amp; MICRONUTRIENT ESTIMATION</span>
+        <span>&bull; MISE-EN-PLACE CHECKLIST</span>
+        <span>&bull; ZERO FLAVOR DILUTION</span>
+      </div>
+    </div>
+
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="top-navbar">
+      <a href="#hero" class="nav-brand" aria-label="Gustometric Home">
+        <div class="brand-mark">G</div>
+        <div class="brand-text">GUSTO<span>METRIC</span></div>
+        <span class="brand-badge">CULINARY ATELIER</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#science" class="nav-link-item">The Science</a>
+        <a href="#hero-preview" class="nav-link-item">Live Preview</a>
+        <a href="#recipe-lab" class="nav-cta-btn">Enter The Recipe Lab &rarr;</a>
+      </div>
+    </nav>
+
+    <!-- CINEMATIC EDITORIAL HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-grid-pattern"></div>
+
+      <div class="hero-container">
+        <!-- Hero Left Column -->
+        <div class="hero-text-col">
+          <div class="hero-badge-pill">
+            The Architectural Recipe Scaler
+          </div>
+
+          <h1 class="hero-title">
+            ONE RECIPE.<br />
+            <span class="gold-highlight">INFINITE</span> POSSIBILITIES.
+          </h1>
+
+          <p class="hero-subtitle">
+            Scale intimate dinners for two into banquet feasts with mathematical ratio fidelity. Zero flavor dilution. Zero texture breakdown. Detailed nutrition profiles for mindful gastronomy.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#recipe-lab" class="btn-hero-primary" id="btn-hero-cta">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              Enter The Recipe Lab
+            </a>
+            <a href="#hero-preview" class="btn-hero-secondary">
+              Live Serving Demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Interactive Transformer Widget -->
+        <div class="hero-visual-card" id="hero-preview">
+          <div class="visual-header">
+            <div class="visual-status">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+              Live Transformation Preview
+            </div>
+            <div class="visual-scale-indicator">
+              <span id="demo-factor-display">1.5&times;</span>
+            </div>
+          </div>
+
+          <div class="sim-preview-box">
+            <div class="sim-control-label">
+              <span>Quick Batch Multiplier</span>
+              <span id="demo-servings-text" style="color: var(--brass-gold-light); font-weight: 800;">6 Servings</span>
+            </div>
+
+            <div class="sim-batch-buttons">
+              <button type="button" class="sim-batch-btn" data-serv="2">0.5&times; (2)</button>
+              <button type="button" class="sim-batch-btn active" data-serv="6">1.5&times; (6)</button>
+              <button type="button" class="sim-batch-btn" data-serv="8">2.0&times; (8)</button>
+              <button type="button" class="sim-batch-btn" data-serv="16">4.0&times; (16)</button>
+            </div>
+
+            <!-- Scaled item rows -->
+            <div class="sim-preview-items">
+              <div class="sim-item-row">
+                <span class="sim-item-name"><span class="sim-item-dot"></span> Madagascar Vanilla Flour</span>
+                <div class="sim-item-values">
+                  <span class="sim-item-orig">Base 2c</span>
+                  <span id="demo-ing-1">3 cups</span>
+                </div>
+              </div>
+              <div class="sim-item-row">
+                <span class="sim-item-name"><span class="sim-item-dot"></span> Whole Farmstead Milk</span>
+                <div class="sim-item-values">
+                  <span class="sim-item-orig">Base 1.5c</span>
+                  <span id="demo-ing-2">2 ¼ cups</span>
+                </div>
+              </div>
+              <div class="sim-item-row">
+                <span class="sim-item-name"><span class="sim-item-dot"></span> Unrefined Golden Sugar</span>
+                <div class="sim-item-values">
+                  <span class="sim-item-orig">Base 4tbsp</span>
+                  <span id="demo-ing-3">6 tbsp</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clean Metrics Bar -->
+          <div class="hero-metrics-bar">
+            <div class="metric-cell">
+              <div class="metric-num">100<small>%</small></div>
+              <div class="metric-label">Ratio Fidelity</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-num">&le;4<small>dec</small></div>
+              <div class="metric-label">Resolution</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-num">Instant</div>
+              <div class="metric-label">Real-Time Engine</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURAL PILLARS & SCIENCE SECTION -->
+    <section class="science-section" id="science">
+      <div class="science-container">
+        <div class="section-eyebrow">The Culinary Mathematics</div>
+        <h2 class="section-main-heading">Engineered for Culinary Perfection</h2>
+
+        <div class="features-grid">
+          <!-- Pillar 1 -->
+          <div class="feature-pillar-card">
+            <div class="pillar-icon-box">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Sub-Milligram Precision</h3>
+            <p class="pillar-desc">
+              Executes <code>originalAmount &times; desiredServings / originalServings</code> without premature rounding to avoid flavor distortion across scale.
+            </p>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="feature-pillar-card">
+            <div class="pillar-icon-box">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Smart Kitchen Fractions</h3>
+            <p class="pillar-desc">
+              Automatically maps calculated measurements into ergonomic kitchen standards (½, ⅓, ⅔, ¼, ¾, ⅛) while displaying the exact decimal value for lab-grade accuracy.
+            </p>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="feature-pillar-card">
+            <div class="pillar-icon-box">
+              <svg viewBox="0 0 24 24">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Mise-en-Place Tracking</h3>
+            <p class="pillar-desc">
+              Integrated preparation checklist with real-time progress indicators and localStorage persistence keeps busy kitchen workflows coordinated and saved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATOR WORKSPACE -->
+    <section class="calculator-section" id="recipe-lab">
+      <div class="app-container">
+        <!-- WORKSPACE HEADER -->
+        <header class="app-header">
+          <div class="header-badge">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z"/>
+            </svg>
+            Adaptive Culinary Lab
+          </div>
+          <h2 class="main-title">GUSTO<span class="highlight">METRIC</span></h2>
+          <p class="main-subtitle">Perfect portions. Precise ingredients.</p>
+        </header>
+
+        <!-- INSTANT RECIPE PRESETS -->
+        <aside class="presets-section" aria-label="Instant Recipe Presets">
+          <div class="presets-header">
+            <span class="presets-title">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+              Instant Recipe Presets
+            </span>
+            <span style="font-size: 0.74rem; color: var(--text-muted);">Click to load &amp; scale</span>
+          </div>
+          <div class="presets-grid">
+            <button type="button" class="preset-chip" id="preset-pancakes">
+              <span class="preset-icon">🥞</span>
+              <div class="preset-text">
+                <strong>Fluffy Pancakes</strong>
+                <span class="preset-servings">4 &rarr; 6 servings</span>
+                <span class="preset-nutri">~245 kcal &bull; 38g C &bull; 6g P</span>
+              </div>
+            </button>
+            <button type="button" class="preset-chip" id="preset-lemonade">
+              <span class="preset-icon">🍋</span>
+              <div class="preset-text">
+                <strong>Fresh Lemonade</strong>
+                <span class="preset-servings">4 &rarr; 8 servings</span>
+                <span class="preset-nutri">~85 kcal &bull; 22g C &bull; 0g F</span>
+              </div>
+            </button>
+            <button type="button" class="preset-chip" id="preset-soup">
+              <span class="preset-icon">🥣</span>
+              <div class="preset-text">
+                <strong>Vegetable Soup</strong>
+                <span class="preset-servings">6 &rarr; 12 servings</span>
+                <span class="preset-nutri">~42 kcal &bull; 8g C &bull; 2g Fib</span>
+              </div>
+            </button>
+          </div>
+        </aside>
+
+        <!-- GLOBAL ERROR NOTIFICATION -->
+        <div id="global-alert" class="alert-banner" role="alert" aria-live="assertive">
+          <span id="global-alert-text"></span>
+        </div>
+
+        <!-- MAIN RECIPE FORM -->
+        <main>
+          <form id="recipe-form" novalidate onsubmit="return false;">
+            <div class="card">
+              <!-- SECTION 1: DISH & PORTION DETAILS -->
+              <section class="card-section" aria-labelledby="heading-dish-details">
+                <h3 id="heading-dish-details" class="section-heading">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/>
+                  </svg>
+                  Dish &amp; Serving Details
+                </h3>
+
+                <div class="grid-row full">
+                  <div class="form-group">
+                    <label for="dish-name">
+                      <span>Dish Name</span>
+                      <span class="label-hint">Required</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="dish-name"
+                      name="dish-name"
+                      placeholder="e.g. Grandma's Famous Pancakes"
+                      autocomplete="off"
+                      aria-describedby="err-dish-name"
+                    />
+                    <div id="err-dish-name" class="field-error" aria-live="polite"></div>
+                  </div>
+                </div>
+
+                <div class="grid-row">
+                  <div class="form-group">
+                    <label for="orig-servings">
+                      <span>Original Servings</span>
+                      <span class="label-hint">Yield &gt; 0</span>
+                    </label>
+                    <input
+                      type="number"
+                      id="orig-servings"
+                      name="orig-servings"
+                      step="any"
+                      min="0.0001"
+                      placeholder="e.g. 4"
+                      aria-describedby="err-orig-servings"
+                    />
+                    <div id="err-orig-servings" class="field-error" aria-live="polite"></div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="dest-servings">
+                      <span>Desired Servings</span>
+                      <span class="label-hint">Target &gt; 0</span>
+                    </label>
+                    <input
+                      type="number"
+                      id="dest-servings"
+                      name="dest-servings"
+                      step="any"
+                      min="0.0001"
+                      placeholder="e.g. 6"
+                      aria-describedby="err-dest-servings"
+                    />
+                    <div id="err-dest-servings" class="field-error" aria-live="polite"></div>
+                  </div>
+                </div>
+
+                <!-- INTERACTIVE PORTION DIAL -->
+                <div class="portion-dial-box">
+                  <div class="portion-dial-header">
+                    <span class="dial-title">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                      </svg>
+                      Interactive Serving Dial &amp; Multiplier
+                    </span>
+                    <span id="live-multiplier-badge" class="live-multiplier-badge">1.00&times; Multiplier</span>
+                  </div>
+
+                  <div class="portion-slider-container">
+                    <span style="font-size: 0.78rem; font-weight: 700; color: var(--text-muted);">1</span>
+                    <input
+                      type="range"
+                      id="serving-slider"
+                      class="portion-slider"
+                      min="1"
+                      max="24"
+                      step="0.5"
+                      value="6"
+                      aria-label="Quick adjust desired servings"
+                    />
+                    <span style="font-size: 0.78rem; font-weight: 700; color: var(--text-muted);">24</span>
+                  </div>
+
+                  <div class="portion-quick-buttons">
+                    <span style="font-size: 0.75rem; font-weight: 600; color: var(--text-muted); align-self: center; margin-right: 4px;">Quick Scaler:</span>
+                    <button type="button" class="btn-quick-adjust" data-factor="0.5">&frac12;&times; Half</button>
+                    <button type="button" class="btn-quick-adjust" data-factor="1">1&times; Single</button>
+                    <button type="button" class="btn-quick-adjust" data-factor="1.5">1.5&times;</button>
+                    <button type="button" class="btn-quick-adjust" data-factor="2">2&times; Double</button>
+                    <button type="button" class="btn-quick-adjust" data-factor="3">3&times; Triple</button>
+                    <button type="button" class="btn-quick-adjust" data-step="-1">-1 Port.</button>
+                    <button type="button" class="btn-quick-adjust" data-step="1">+1 Port.</button>
+                  </div>
+                </div>
+              </section>
+
+              <!-- SECTION 2: THREE INGREDIENTS -->
+              <section class="card-section" aria-labelledby="heading-ingredients">
+                <h3 id="heading-ingredients" class="section-heading">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 3v18M3 12h18M6 8l12 8M6 16l12-8"/>
+                  </svg>
+                  Ingredient Measurements
+                </h3>
+
+                <!-- Ingredient 1 -->
+                <div class="ingredient-box">
+                  <div class="ingredient-header">
+                    <span>Ingredient 1</span>
+                    <span>Required &bull; Qty &ge; 0</span>
+                  </div>
+                  <div class="ingredient-grid">
+                    <div class="form-group">
+                      <label for="ing-name-1">
+                        <span>Name</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="ing-name-1"
+                        name="ing-name-1"
+                        placeholder="e.g. All-Purpose Flour"
+                        autocomplete="off"
+                        aria-describedby="err-ing-name-1"
+                      />
+                      <div id="err-ing-name-1" class="field-error" aria-live="polite"></div>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="ing-qty-1">
+                        <span>Original Quantity</span>
+                      </label>
+                      <input
+                        type="number"
+                        id="ing-qty-1"
+                        name="ing-qty-1"
+                        step="any"
+                        min="0"
+                        placeholder="e.g. 2"
+                        aria-describedby="err-ing-qty-1"
+                      />
+                      <div id="err-ing-qty-1" class="field-error" aria-live="polite"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Ingredient 2 -->
+                <div class="ingredient-box">
+                  <div class="ingredient-header">
+                    <span>Ingredient 2</span>
+                    <span>Required &bull; Qty &ge; 0</span>
+                  </div>
+                  <div class="ingredient-grid">
+                    <div class="form-group">
+                      <label for="ing-name-2">
+                        <span>Name</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="ing-name-2"
+                        name="ing-name-2"
+                        placeholder="e.g. Whole Milk"
+                        autocomplete="off"
+                        aria-describedby="err-ing-name-2"
+                      />
+                      <div id="err-ing-name-2" class="field-error" aria-live="polite"></div>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="ing-qty-2">
+                        <span>Original Quantity</span>
+                      </label>
+                      <input
+                        type="number"
+                        id="ing-qty-2"
+                        name="ing-qty-2"
+                        step="any"
+                        min="0"
+                        placeholder="e.g. 1.5"
+                        aria-describedby="err-ing-qty-2"
+                      />
+                      <div id="err-ing-qty-2" class="field-error" aria-live="polite"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Ingredient 3 -->
+                <div class="ingredient-box">
+                  <div class="ingredient-header">
+                    <span>Ingredient 3</span>
+                    <span>Required &bull; Qty &ge; 0</span>
+                  </div>
+                  <div class="ingredient-grid">
+                    <div class="form-group">
+                      <label for="ing-name-3">
+                        <span>Name</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="ing-name-3"
+                        name="ing-name-3"
+                        placeholder="e.g. Granulated Sugar"
+                        autocomplete="off"
+                        aria-describedby="err-ing-name-3"
+                      />
+                      <div id="err-ing-name-3" class="field-error" aria-live="polite"></div>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="ing-qty-3">
+                        <span>Original Quantity</span>
+                      </label>
+                      <input
+                        type="number"
+                        id="ing-qty-3"
+                        name="ing-qty-3"
+                        step="any"
+                        min="0"
+                        placeholder="e.g. 0.5"
+                        aria-describedby="err-ing-qty-3"
+                      />
+                      <div id="err-ing-qty-3" class="field-error" aria-live="polite"></div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- ACTION BUTTONS -->
+              <div class="action-row">
+                <button type="button" id="btn-scale" class="btn-primary">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1zM2 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/>
+                    <path d="M7 21h10M12 3v18M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>
+                  </svg>
+                  Scale Recipe
+                </button>
+
+                <button type="button" id="btn-clear" class="btn-secondary">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                  </svg>
+                  Clear Recipe
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <!-- CONTEXTUAL EMPTY STATE -->
+          <div id="empty-state" class="empty-state-card" aria-hidden="false">
+            <span class="empty-state-icon">⚖️</span>
+            <div class="empty-state-title">Ready for Your Culinary Calculations</div>
+            <p class="empty-state-desc">Enter your recipe ingredients above or pick a quick preset to view smart kitchen fractions, transformation views, macro &amp; micronutrient analysis, and the prep checklist.</p>
+          </div>
+
+          <!-- RESULTS SECTION -->
+          <section
+            id="results-card"
+            role="region"
+            aria-labelledby="res-dish-name"
+            aria-live="polite"
+          >
+            <div class="results-header">
+              <span class="results-tag">Scaled Laboratory Results</span>
+              <h3 id="res-dish-name" class="results-dish-title">Dish Title</h3>
+              <p class="results-meta">
+                Adjusted for <strong><span id="res-servings-count">0</span> servings</strong>
+                <span class="results-ratio-tag" id="res-scale-factor">1.0&times;</span>
+              </p>
+            </div>
+
+            <!-- COOKING PROGRESS CHECKLIST BAR -->
+            <div class="prep-progress-container">
+              <div class="prep-progress-header">
+                <span id="prep-progress-text">Prep Progress: 0 of 3 ingredients measured</span>
+                <span id="prep-progress-percent">0%</span>
+              </div>
+              <div class="prep-progress-track">
+                <div id="prep-progress-bar" class="prep-progress-fill"></div>
+              </div>
+            </div>
+
+            <!-- INGREDIENT TRANSFORMATION VIEW -->
+            <div class="transformation-list">
+              <!-- Ingredient 1 -->
+              <div class="ingredient-transform-card" id="transform-card-1">
+                <label class="prep-check-label" title="Mark prepped">
+                  <input type="checkbox" id="prep-check-1" class="prep-checkbox" aria-label="Mark Ingredient 1 as prepared">
+                </label>
+                <div class="ingredient-detail-cell">
+                  <span class="result-name" id="res-name-1">Ingredient 1</span>
+                  <span class="orig-comparison-note">Original: <strong id="res-orig-qty-1">0</strong></span>
+                </div>
+                <div class="visualizer-cell">
+                  <span class="diff-pill neutral" id="res-diff-pill-1">1.0&times;</span>
+                  <div class="proportional-bar-bg">
+                    <div class="proportional-bar-fill" id="res-bar-1"></div>
+                  </div>
+                </div>
+                <div class="quantity-display-cell">
+                  <span class="fraction-badge" id="res-fraction-1">0</span>
+                  <span class="decimal-exact">(<span id="res-qty-1">0</span> exact)</span>
+                </div>
+              </div>
+
+              <!-- Ingredient 2 -->
+              <div class="ingredient-transform-card" id="transform-card-2">
+                <label class="prep-check-label" title="Mark prepped">
+                  <input type="checkbox" id="prep-check-2" class="prep-checkbox" aria-label="Mark Ingredient 2 as prepared">
+                </label>
+                <div class="ingredient-detail-cell">
+                  <span class="result-name" id="res-name-2">Ingredient 2</span>
+                  <span class="orig-comparison-note">Original: <strong id="res-orig-qty-2">0</strong></span>
+                </div>
+                <div class="visualizer-cell">
+                  <span class="diff-pill neutral" id="res-diff-pill-2">1.0&times;</span>
+                  <div class="proportional-bar-bg">
+                    <div class="proportional-bar-fill" id="res-bar-2"></div>
+                  </div>
+                </div>
+                <div class="quantity-display-cell">
+                  <span class="fraction-badge" id="res-fraction-2">0</span>
+                  <span class="decimal-exact">(<span id="res-qty-2">0</span> exact)</span>
+                </div>
+              </div>
+
+              <!-- Ingredient 3 -->
+              <div class="ingredient-transform-card" id="transform-card-3">
+                <label class="prep-check-label" title="Mark prepped">
+                  <input type="checkbox" id="prep-check-3" class="prep-checkbox" aria-label="Mark Ingredient 3 as prepared">
+                </label>
+                <div class="ingredient-detail-cell">
+                  <span class="result-name" id="res-name-3">Ingredient 3</span>
+                  <span class="orig-comparison-note">Original: <strong id="res-orig-qty-3">0</strong></span>
+                </div>
+                <div class="visualizer-cell">
+                  <span class="diff-pill neutral" id="res-diff-pill-3">1.0&times;</span>
+                  <div class="proportional-bar-bg">
+                    <div class="proportional-bar-fill" id="res-bar-3"></div>
+                  </div>
+                </div>
+                <div class="quantity-display-cell">
+                  <span class="fraction-badge" id="res-fraction-3">0</span>
+                  <span class="decimal-exact">(<span id="res-qty-3">0</span> exact)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- COMPREHENSIVE NUTRITIONAL MACRO & MICRONUTRIENT PROFILE CARD -->
+            <div class="nutrition-card">
+              <div class="nutrition-header">
+                <div class="nutrition-title-wrap">
+                  <span class="nutrition-badge">CULINARY NUTRITION</span>
+                  <h4 class="nutrition-title">Nutritional Profile &amp; Macros</h4>
+                </div>
+                <div class="nutrition-mode-toggle" role="tablist" aria-label="Nutritional View Mode">
+                  <button type="button" class="nutrition-toggle-btn active" id="nutri-mode-serving" role="tab" aria-selected="true">Per Serving</button>
+                  <button type="button" class="nutrition-toggle-btn" id="nutri-mode-batch" role="tab" aria-selected="false">Total Batch (<span id="nutri-batch-servings">6</span>)</button>
+                </div>
+              </div>
+
+              <!-- Dietary Profile Tags -->
+              <div class="dietary-tags-row" id="dietary-tags-container">
+                <!-- Dynamically populated tags -->
+              </div>
+
+              <!-- Primary 4 Macronutrients -->
+              <div class="nutrition-grid">
+                <div class="nutri-stat-box">
+                  <span class="nutri-stat-label">Energy</span>
+                  <span class="nutri-stat-val" id="nutri-val-cal">0 <small>kcal</small></span>
+                  <span class="nutri-stat-sub" id="nutri-sub-cal-dv">% DV: ~0%</span>
+                </div>
+                <div class="nutri-stat-box">
+                  <span class="nutri-stat-label">Carbohydrates</span>
+                  <span class="nutri-stat-val" id="nutri-val-carbs">0 <small>g</small></span>
+                  <span class="nutri-stat-sub" id="nutri-sub-carbs-dv">% DV: ~0%</span>
+                </div>
+                <div class="nutri-stat-box">
+                  <span class="nutri-stat-label">Protein</span>
+                  <span class="nutri-stat-val" id="nutri-val-protein">0 <small>g</small></span>
+                  <span class="nutri-stat-sub" id="nutri-sub-protein-dv">% DV: ~0%</span>
+                </div>
+                <div class="nutri-stat-box">
+                  <span class="nutri-stat-label">Total Fats</span>
+                  <span class="nutri-stat-val" id="nutri-val-fat">0 <small>g</small></span>
+                  <span class="nutri-stat-sub" id="nutri-sub-fat-dv">% DV: ~0%</span>
+                </div>
+              </div>
+
+              <!-- Secondary Micronutrients -->
+              <div class="micro-nutri-grid">
+                <div class="micro-cell">
+                  <span class="micro-label">Dietary Fiber</span>
+                  <span class="micro-val" id="micro-val-fiber">0 g</span>
+                  <span class="micro-dv" id="micro-dv-fiber">0% DV</span>
+                </div>
+                <div class="micro-cell">
+                  <span class="micro-label">Total Sugars</span>
+                  <span class="micro-val" id="micro-val-sugar">0 g</span>
+                  <span class="micro-dv" id="micro-dv-sugar">0% DV</span>
+                </div>
+                <div class="micro-cell">
+                  <span class="micro-label">Sodium</span>
+                  <span class="micro-val" id="micro-val-sodium">0 mg</span>
+                  <span class="micro-dv" id="micro-dv-sodium">0% DV</span>
+                </div>
+                <div class="micro-cell">
+                  <span class="micro-label">Saturated Fat</span>
+                  <span class="micro-val" id="micro-val-satfat">0 g</span>
+                  <span class="micro-dv" id="micro-dv-satfat">0% DV</span>
+                </div>
+              </div>
+
+              <!-- Caloric Macro Ratio Bar -->
+              <div class="macro-bar-container">
+                <div class="macro-bar-header">
+                  <span>Caloric Macro Distribution</span>
+                  <span id="macro-ratio-text">Carbs 65% &bull; Protein 15% &bull; Fats 20%</span>
+                </div>
+                <div class="macro-bar-track">
+                  <div class="macro-bar-seg seg-carbs" id="macro-bar-carbs" style="width: 65%;"></div>
+                  <div class="macro-bar-seg seg-protein" id="macro-bar-protein" style="width: 15%;"></div>
+                  <div class="macro-bar-seg seg-fat" id="macro-bar-fat" style="width: 20%;"></div>
+                </div>
+              </div>
+
+              <!-- Per-Ingredient Nutritional Contribution Breakdown -->
+              <div class="ing-nutri-table-wrap">
+                <div class="ing-nutri-table-title">Ingredient Contribution Breakdown</div>
+                <table class="ing-nutri-table">
+                  <thead>
+                    <tr>
+                      <th>Ingredient</th>
+                      <th>Scaled Qty</th>
+                      <th>Calories</th>
+                      <th>Carbs</th>
+                      <th>Protein</th>
+                      <th>Fats</th>
+                    </tr>
+                  </thead>
+                  <tbody id="ing-nutri-tbody">
+                    <!-- Populated dynamically -->
+                  </tbody>
+                </table>
+                <p class="nutri-disclaimer">
+                  &bull; Nutritional figures are computed from standard culinary reference values based on scaled quantities. Daily Value (% DV) reference based on a 2,000 kcal diet.
+                </p>
+              </div>
+            </div>
+
+            <!-- FOOTER ACTIONS -->
+            <div class="results-footer-actions">
+              <button type="button" id="btn-copy-recipe" class="btn-copy">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                Copy Scaled Kitchen Card
+              </button>
+              <span id="copy-status" class="copy-feedback" aria-live="polite">&check; Copied to clipboard!</span>
+            </div>
+          </section>
+        </main>
+      </div>
+    </section>
+
+    <!-- VANILLA JAVASCRIPT APPLICATION LOGIC -->
+    <script src="./script.js"></script>
+  </body>
+</html>
